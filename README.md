@@ -1,6 +1,6 @@
 # skills-tcg
 # Welcome to Summoned Roles!
-## The "Skills" section of my CV turned RPG-Trading Card Game! 
+## The "Skills" section of my CV in RPG-Trading Card Game Style! 
 
 ### Step 1. 
 Simply choose an aspect of CC (OrdAura-X, LiaseIllume, FathomDepth, SearchLight, or FyreForge), and see the cards from that skillset magically appear before you.
